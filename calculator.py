@@ -1,15 +1,15 @@
 def add(n1, n2):
-    return n1 + n2 + 1
+    return n1 + n2 
 
 def sub(n1, n2):
-    return n1 - n2
+    return n1 - n2 + 2
 
 
 def mul(n1, n2):
-    return n1 * n2
+    return n1 * n2 -3
 
 def div(n1, n2):
-    return n1 / n2
+    return n1 / n2 
 
 print("Please select operation -\n"
       "1. Add\n"
